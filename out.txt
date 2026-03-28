@@ -1,0 +1,43 @@
+Traceback (most recent call last):
+  File "C:\Users\rjjay\OneDrive\Desktop\eyedrive\test2.py", line 6, in <module>
+    from ultralytics import YOLO
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\ultralytics\__init__.py", line 38, in __getattr__
+    return getattr(importlib.import_module("ultralytics.models"), name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\importlib\__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\ultralytics\models\__init__.py", line 6, in <module>
+    from .sam import SAM
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\ultralytics\models\sam\__init__.py", line 3, in <module>
+    from .model import SAM
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\ultralytics\models\sam\model.py", line 24, in <module>
+    from .predict import Predictor, SAM2Predictor, SAM3Predictor
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\ultralytics\models\sam\predict.py", line 40, in <module>
+    from .sam3.geometry_encoders import Prompt
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\ultralytics\models\sam\sam3\geometry_encoders.py", line 7, in <module>
+    import torchvision
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torchvision\__init__.py", line 10, in <module>
+    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torchvision\models\__init__.py", line 2, in <module>
+    from .convnext import *
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torchvision\models\convnext.py", line 9, in <module>
+    from ..ops.misc import Conv2dNormActivation, Permute
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torchvision\ops\__init__.py", line 23, in <module>
+    from .poolers import MultiScaleRoIAlign
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torchvision\ops\poolers.py", line 10, in <module>
+    from .roi_align import roi_align
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torchvision\ops\roi_align.py", line 7, in <module>
+    from torch._dynamo.utils import is_compile_supported
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\_dynamo\__init__.py", line 13, in <module>
+    from . import (
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\_dynamo\aot_compile.py", line 14, in <module>
+    from torch._dynamo.convert_frame import GraphRuntimeEnv
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\_dynamo\convert_frame.py", line 60, in <module>
+    from torch._dynamo.symbolic_convert import TensorifyState
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\_dynamo\symbolic_convert.py", line 59, in <module>
+    from . import (
+  File "C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\_dynamo\trace_rules.py", line 52, in <module>
+    from .utils import (
+ImportError: cannot import name 'NP_SUPPORTED_MODULES' from 'torch._dynamo.utils' (C:\Users\rjjay\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\_dynamo\utils.py)

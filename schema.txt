@@ -1,0 +1,8 @@
+(0, 'tutor_id', 'INTEGER', 0, None, 1)
+(1, 'name', 'TEXT', 1, None, 0)
+(2, 'email', 'TEXT', 1, None, 0)
+(3, 'dept', 'TEXT', 1, None, 0)
+(1, 'abc', 'jayadev22ra125@vjcet.org', 'AD')
+(2, 'pqr', 'abhijith22ra124@vjcet.org', 'CS')
+(3, 'lmn', 'jose22ra253@vjcet.org', 'EC')
+(5, 'Rjjay', 'rjjay831@gmail.com', 'Computer Science')
